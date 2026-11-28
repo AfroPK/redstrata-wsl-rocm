@@ -1,0 +1,8 @@
+# Drop into C:\llama-swap\config.yaml under `models:`
+# Replace `YOUR_USER` with your WSL Linux username and `Ubuntu` with your distro name if different.
+models:
+  "inkling2-mini-redstrata":
+    name: "Inkling 2 Mini Q4_0 (RedStrata WSL + DSpark)"
+    cmd: C:\Windows\System32\wsl.exe -d Ubuntu -u YOUR_USER -- bash -l /home/YOUR_USER/RedStrata/serve-swap.sh ${PORT}
+    cmdStop: C:\Windows\System32\wsl.exe -d Ubuntu -u YOUR_USER -- bash /home/YOUR_USER/RedStrata/stop-swap.sh
+    checkEndpoint: /v1/models

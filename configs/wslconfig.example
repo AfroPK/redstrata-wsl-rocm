@@ -1,0 +1,7 @@
+# Save as C:\Users\<YourWindowsUser>\.wslconfig, then run `wsl --shutdown` in PowerShell.
+# On a 32 GB RAM host, 26 GB leaves enough headroom for Windows while fitting a 14+ GiB Q4_0 model + KV cache in WSL.
+[wsl2]
+memory=26GB
+
+[experimental]
+hostAddressLoopback=true
